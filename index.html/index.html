@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total Elite Service - Accueil & Commande</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f4f7f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        /* Style de la page d'accueil */
+        .hero-section { 
+            background: white; 
+            padding: 40px 20px; 
+            border-bottom: 5px solid #0d6efd; 
+            margin-bottom: 30px;
+            border-radius: 0 0 20px 20px;
+        }
+        .hero-image { 
+            max-height: 250px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        /* Style de la commande */
+        .prix-display { font-weight: bold; color: #d63031; }
+        .category-head { background-color: #dfe6e9; font-weight: bold; text-align: center; color: #2d3436; }
+        .table-container { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .btn-whatsapp { background-color: #25D366; color: white; font-weight: bold; font-size: 1.2rem; border: none; transition: 0.3s; }
+        .btn-whatsapp:hover { background-color: #128C7E; transform: scale(1.02); color: white; }
+        .total-box { 
+            position: sticky; 
+            top: 10px; 
+            background: #0d6efd; 
+            color: white; 
+            padding: 15px; 
+            border-radius: 10px; 
+            font-size: 1.4rem; 
+            font-weight: bold; 
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-section text-center shadow-sm">
+        <div class="container">
+            <img src="photo.jpg" alt="Bienvenue chez Total Elite Service" class="hero-image img-fluid">
+            
+            <h1 class="fw-bold text-primary">BIENVENUE CHEZ TOTAL ELITE SERVICE</h1>
+            <p class="lead text-muted">Votre expert en livraison de boissons et produits frais à <strong>Bohicon</strong>.</p>
+            
+            <div class="d-flex justify-content-center gap-3 mt-3 flex-wrap">
+                <div class="badge bg-light text-dark p-3 border">📍 Bohicon, Bénin</div>
+                <a href="tel:+22995327629" class="btn btn-outline-primary px-4 shadow-sm">
+                    📞 Appeler : +229 95 32 76 29
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="table-container text-center">
+            <h3 class="mb-4 fw-bold">Passez votre commande ici 👇</h3>
+            
+            <div class="total-box mb-4">TOTAL : <span id="total-general">0</span> FCFA</div>
+            
+            <div class="table-responsive">
+                <table class="table table-hover align-middle text-start">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Désignation</th>
+                            <th>Prix</th>
+                            <th style="width: 100px;">Qté</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="category-head"><td colspan="3">🍻 BIÈRES</td></tr>
+                        <tr class="p-row" data-n="Flag" data-p="6100"><td>Flag</td><td class="prix-display">6100</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="La béninoise 0,66" data-p="6100"><td>La béninoise 0,66</td><td class="prix-display">6100</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="La béninoise 0,33" data-p="6700"><td>La béninoise 0,33</td><td class="prix-display">6700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Beaufort 0,50" data-p="6100"><td>Beaufort 0,50</td><td class="prix-display">6100</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Beaufort 0,33" data-p="8900"><td>Beaufort 0,33</td><td class="prix-display">8900</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Chill 0,50" data-p="5200"><td>Chill 0,50</td><td class="prix-display">5200</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Chill 0,33" data-p="6700"><td>Chill 0,33</td><td class="prix-display">6700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Pils Togo 0,66" data-p="7800"><td>Pils Togo 0,66</td><td class="prix-display">7800</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Pils Togo 0,33" data-p="9500"><td>Pils Togo 0,33</td><td class="prix-display">9500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="BB Lager 0,66" data-p="7800"><td>BB Lager 0,66</td><td class="prix-display">7800</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="BB Lager 0,33" data-p="9500"><td>BB Lager 0,33</td><td class="prix-display">9500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Castel" data-p="5200"><td>Castel</td><td class="prix-display">5200</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Dopel noir" data-p="6100"><td>Dopel noir</td><td class="prix-display">6100</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Awoyo" data-p="9200"><td>Awoyo</td><td class="prix-display">9200</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Pils Bénin" data-p="6900"><td>Pils Bénin</td><td class="prix-display">6900</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Eku" data-p="11500"><td>Eku</td><td class="prix-display">11500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">🥤 SUCRERIES</td></tr>
+                        <tr class="p-row" data-n="Sucrerie 0,50" data-p="4300"><td>Sucrerie 0,50</td><td class="prix-display">4300</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Sucrerie 0,33" data-p="4700"><td>Sucrerie 0,33</td><td class="prix-display">4700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Malta café" data-p="6700"><td>Malta café</td><td class="prix-display">6700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Sprite carnet" data-p="5500"><td>Sprite carnet</td><td class="prix-display">5500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Coca-Cola Carnet" data-p="5500"><td>Coca-Cola Carnet</td><td class="prix-display">5500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Fanta" data-p="5500"><td>Fanta</td><td class="prix-display">5500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">⚡ ÉNERGIE & LUXE</td></tr>
+                        <tr class="p-row" data-n="Dopel Energy" data-p="9700"><td>Dopel Energy</td><td class="prix-display">9700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Guiness" data-p="12600"><td>Guiness</td><td class="prix-display">12600</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Vody" data-p="12600"><td>Vody</td><td class="prix-display">12600</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="XXL" data-p="9700"><td>XXL</td><td class="prix-display">9700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Racine" data-p="9000"><td>Racine</td><td class="prix-display">9000</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Desperado" data-p="9000"><td>Desperado</td><td class="prix-display">9000</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Rox" data-p="12000"><td>Rox</td><td class="prix-display">12000</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Carnet Heineken" data-p="7700"><td>Carnet Heineken</td><td class="prix-display">7700</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Heineken" data-p="17500"><td>Heineken</td><td class="prix-display">17500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">💧 EAUX</td></tr>
+                        <tr class="p-row" data-n="Eau fresh" data-p="1300"><td>Eau fresh</td><td class="prix-display">1300</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Contesse 0,33" data-p="1400"><td>Contesse 0,33</td><td class="prix-display">1400</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Contesse 1,5" data-p="2300"><td>Contesse 1,5</td><td class="prix-display">2300</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="FIFA" data-p="2000"><td>FIFA</td><td class="prix-display">2000</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Kuwab" data-p="2300"><td>Kuwab</td><td class="prix-display">2300</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Possotomè" data-p="2500"><td>Possotomè</td><td class="prix-display">2500</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                        <tr class="p-row" data-n="Poso citron" data-p="2400"><td>Poso citron</td><td class="prix-display">2400</td><td><input type="number" class="form-control qty" min="0" value="0"></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-4 text-start">
+                <label class="form-label fw-bold">📍 Votre adresse précise pour la livraison :</label>
+                <textarea id="adresse" class="form-control" rows="2" placeholder="Ex: Bohicon, Quartier Agbangon, maison verte..."></textarea>
+            </div>
+
+            <button onclick="envoyerWhatsApp()" class="btn btn-whatsapp w-100 mt-4 py-3 shadow">
+                ✅ Valider et Envoyer sur WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <footer class="text-center pb-4 text-muted">
+        <small>&copy; 2025 Total Elite Service - Bohicon, Bénin</small>
+    </footer>
+
+    <script>
+        // Calcul automatique du total
+        const inputs = document.querySelectorAll('.qty');
+        inputs.forEach(input => {
+            input.addEventListener('input', () => {
+                let total = 0;
+                document.querySelectorAll('.p-row').forEach(row => {
+                    const prix = parseInt(row.getAttribute('data-p'));
+                    const qte = parseInt(row.querySelector('.qty').value) || 0;
+                    total += prix * qte;
+                });
+                document.getElementById('total-general').innerText = total;
+            });
+        });
+
+        // Envoi WhatsApp
+        function envoyerWhatsApp() {
+            const numeroDestinataire = "22995327629";
+            let message = "*NOUVELLE COMMANDE - TOTAL ELITE SERVICE*\n----------------------------\n";
+            let totalGeneral = 0;
+            let aChoisi = false;
+
+            document.querySelectorAll('.p-row').forEach(row => {
+                const nom = row.getAttribute('data-n');
+                const prix = parseInt(row.getAttribute('data-p'));
+                const qte = parseInt(row.querySelector('.qty').value) || 0;
+
+                if (qte > 0) {
+                    const sousTotal = prix * qte;
+                    message += `• ${nom} : ${qte} x ${prix} = *${sousTotal} FCFA*\n`;
+                    totalGeneral += sousTotal;
+                    aChoisi = true;
+                }
+            });
+
+            if (!aChoisi) {
+                alert("Oups ! Votre panier est vide.");
+                return;
+            }
+
+            const adresseLivraison = document.getElementById('adresse').value || "Bohicon (centre)";
+            message += `\n💰 *TOTAL À PAYER : ${totalGeneral} FCFA*`;
+            message += `\n📍 *LIVRAISON :* ${adresseLivraison}`;
+
+            const url = `https://wa.me/${numeroDestinataire}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
